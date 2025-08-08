@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <script>
+        /*Elabore um script que solicite o nome de dois times de futebol e quanos gols cada um deles marcou.
+
+        Em segida imprima o placar no formato: time 1 gools x gols time2
+        Deve ser também impresso o resultado do jogo: vitória do time 1 ou do tim2 ou empate. */
+
+        do{
+            var time1 = prompt('Insira o nome do time de casa:')
+            var time2 = prompt('Insira o nome do time de fora:')
+            var ptime1 = parseInt(prompt('Quantos gols o time de casa marcou:'))
+            var ptime2 = parseInt(prompt('Quantos gols o time de fora marcou:'))
+
+                document.write(time1 + ' ' + ptime1 + ' x ' + ptime2 + ' ' + time2 + '<br>')
+            if(ptime1 > ptime2){
+                document.write(time1,' venceu o ',time2,'.<br><br>')
+            } else if(ptime1 < ptime2){
+                document.write(time2,' venceu o ',time1,'.<br><br>')
+            } else {
+                document.write('O jogo acabou empatado.<br><br>')
+            }
+        } while (confirm('Deseja adicionar outro jogo?'))
+    
+
+
+    </script>
+<body>
+    
+</body>
+</html>

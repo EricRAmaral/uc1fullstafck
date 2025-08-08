@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function escreverMelhorTime(){
+            document.write('Botafogo');
+        }
+
+        function escreverMelhorTime2(){
+            return 'Botafogo';
+        }
+
+        function escreverMelhorTime3(nome){
+            document.write(nome);
+        }
+
+        function escreverMelhorTime4(time){
+            if(time != 'Botafogo'){
+                time = 'Botafogo';
+            }
+
+            return time;
+        }
+
+        for(i=0; i<15; i++){
+            escreverMelhorTime();
+            document.write('</BR>');
+        }
+
+        document.write(escreverMelhorTime2() + '</BR>')
+
+/*        escreverMelhorTime3('Mirassol');*/
+        document.write(escreverMelhorTime4('Mirassol'));
+    </script>
+</body>
+</html>

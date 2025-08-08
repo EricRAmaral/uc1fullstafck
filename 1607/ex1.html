@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var numero = 1
+        var numero1 = 1
+//      var numero2 = prompt('Digite o numero:')
+        var numero3 = prompt('Digite o numero par:')
+    
+        do {
+            document.write(numero++ , "<br>");
+        }
+        while (numero<=100)
+        
+
+        for (var i = 1; i <= 100; i++) {
+            document.write(numero1 = i , "<br>");
+        }
+
+
+/*      for (i = 1; i <= numero2; i++) {
+            if (i < numero2){
+                document.write(i, ',');
+            }  
+            else
+                document.write(i, '.');
+        } 
+        
+        for (i = 0; i <= numero3; i+=2) {
+            if (i < numero3){
+                document.write(i, ',');
+            }  
+            else
+                document.write(i, '.');
+        } */ 
+
+        for (i = 0; i <= numero3; i++) {
+            if ((i%2)==0 && i < numero3){
+                document.write(i, ' ,');
+            }  
+            if (i == numero3)  
+                document.write(i, '.')
+
+        }         
+    </script>
+</body>
+</html>

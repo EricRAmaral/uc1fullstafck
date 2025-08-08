@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+/* elabore um programa que apresente ao usuário as seguintes opções:
+        Botafogo, Flamengo, Fluminense e Vasco.
+
+        permita que o usuário escolha o time e no final apresente o percentual
+        de votos de cada time.
+
+        em seguida mostree os números de votos de cada time.
+*/
+    
+    times = new Array('Botafogo','Flamengo','Fluminense','Vasco')
+
+        do{
+            time = parseInt(prompt('em qual time você vota: \n 0 - Botafogo \n 1 - Flamengo \n 2 - Fluminense \n 3 - Vasco'))
+/*            if (time == i){
+                document.write(times[i])
+            } */
+        }
+        while (confirm('Deseja votar em outro time?'))
+            
+        for(i=0; i<times.length; i++){
+            if (time == i){
+                document.write(times[i] + '</br>')
+            }
+        }
+    </script>
+</body>
+</html>

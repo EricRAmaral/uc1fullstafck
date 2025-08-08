@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*Elabore um script que solicite o nome de um aluno e duas notas. Em seguida calcule e imprima a média e mostre se o aluno foi aprovado e reprovado,
+        para estar aprovado a média tem de ser acima de 6.5. */
+
+        var name = prompt('Digite um nome:')
+        var nota1 = parseFloat(prompt('Digite a primeira nota:'))
+        var nota2 = parseFloat(prompt('Digite a segunda nota:'))
+        var media = (nota1+nota2)/2
+
+        if(media >= 6.5){
+            document.write('O aluno ', name,'<br>teve média de ', media,' e está aprovado.')
+        }else{
+            document.write('O aluno ', name,'<br>teve média de ', media,' e está reprovado.')
+        }
+    </script>
+    
+</body>
+</html>

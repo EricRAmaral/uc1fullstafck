@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    var separador = ', ';
+    var x = '';
+
+    do{
+        limite = prompt('Digite um limite')
+
+        
+        for (i = 0; i <= limite; i++) {
+/*          if (i < limite){
+                document.write(i, ',');
+            }  
+            else
+               document.write(i, '.');   
+            
+*/      
+            if(i==limite){
+                separador= '.<br> ';
+            }
+            else if(i!=limite){
+                separador = ', '
+            }
+            document.write(i + separador);
+            x = x + i + separador;
+        }
+
+    } while(confirm('Deseja executar novamente?'))
+
+
+    </script>    
+</body>
+</html>
